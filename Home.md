@@ -5,8 +5,8 @@ date | topic
 :---|:---
 06.02 | Experimental design, sequencing technologies, statistics
 13.02 |	Docker Intro
-20.02 | QC Tools, FASTQC
-27.02 | QC Tools
+20.02 | QC Tools, Clipping (BBduk), Merging (BBmerge, PEAR)
+27.02 | QC Tools, Trimming (BBduk), Visualisation (FASTQC) 
 06.03 | Docker II
 13.03 |	Mapping 
 20.03 |	Mapping 

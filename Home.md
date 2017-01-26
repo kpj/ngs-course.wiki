@@ -8,7 +8,7 @@ date | topic
 20.02 | QC Tools, Clipping (BBduk), Merging (BBmerge, PEAR)
 27.02 | QC Tools, Trimming (BBduk), Visualisation (FASTQC) 
 06.03 | Docker II
-13.03 |	Mapping 
+13.03 |	Gene prediction (FragGeneScan), Annotation (HMMER)
 20.03 |	Mapping 
 27.03 |	Amplicons extraction, 16S rRNA, sortmerna
 03.04 |	SILVA Classification, Spring Break Task

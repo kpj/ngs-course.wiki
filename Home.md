@@ -18,3 +18,12 @@ Date | Topic | Responsible
 01.05 |	Public holiday | NA
 08.05 |	Metadata, Submission | Ivaylo Kostadinov, Kim
 15.05 |	Q&A, Feedback | all
+
+Short presentations:
+
+Date | Topic | Responsible
+:---|:---|:---
+20.02 | [BBTools, PEAR)](2.-Quality-control) | Reeve Ahmed, Maleeha Aziz
+27.02 | [FASTQC](2.-Quality-control) | Brooke Fitzgerald
+13.03 |	[FragGeneScan, HMMER](3.-Gene-prediction-and-annotation) | Hote Bhagyashree, Manas Joshi
+20.03 |	[Read mapping (Bowtie, Samtools)](4.-Read-Mapping) | Kim Philip Jablonski

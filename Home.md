@@ -9,7 +9,7 @@ Date | Topic | Responsible
 27.02 | [QC Tools: Trimming (BBduk), Visualisation (FASTQC)](2.-Quality-control) | Frank Oliver Glöckner, Kim
 06.03 | Docker II | Renzo Kottmann, Kim
 13.03 |	[Gene prediction (FragGeneScan), Annotation (HMMER)](3.-Gene-prediction-and-annotation) | Frank Oliver Glöckner, Kim
-20.03 |	[Read mapping](4.-Read-Mapping) | Frank Oliver Glöckner, Kim
+20.03 |	[Read mapping, bowtie, samtools](4.-Read-Mapping) | Frank Oliver Glöckner, Kim
 27.03 |	[rDNA from metagenomes (SortMeRNA)](5.-rDNA-from-metagenomes) | Ivaylo Kostadinov, Kim
 03.04 |	[Taxonomic classification with SILVA(ngs)](5.-rDNA-from-metagenomes); Spring Break Task | Ivaylo Kostadinov, Kim
 10.04 |	Spring Break | NA

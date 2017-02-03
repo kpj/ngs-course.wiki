@@ -20,7 +20,6 @@ Date | Topic | Responsible
 15.05 |	Q&A, Feedback | all
 
 # Short presentations by students:
-
 Date | Topic | Responsible
 :---|:---|:---
 20.02 | [BBTools, PEAR](2.-Quality-control) | Reeve Ahmed, Maleeha Aziz

@@ -4,10 +4,10 @@ course number: 550441 (Bioinformatics for Next Generation Sequencing)
 Date | Topic | Responsible
 :---|:---|:---
 06.02 | Experimental design, sequencing technologies, statistics | Frank Oliver Glöckner
-13.02 |	Docker Intro | Renzo Kottmann, Kim
+13.02 |	[Docker Introduction](1.-Docker) | [Renzo Kottmann](https://renzok.github.io/), Kim
 20.02 | [QC Tools: Clipping (BBduk), Merging (BBmerge, PEAR)](2.-Quality-control) | Frank Oliver Glöckner, Kim
 27.02 | [QC Tools: Trimming (BBduk), Visualisation (FASTQC)](2.-Quality-control) | Frank Oliver Glöckner, Kim
-06.03 | Docker II | Renzo Kottmann, Kim
+06.03 | Docker II | [Renzo Kottmann](https://renzok.github.io/), Kim
 13.03 |	[Gene prediction (FragGeneScan), Annotation (HMMER)](3.-Gene-prediction-and-annotation) | Frank Oliver Glöckner, Kim
 20.03 |	[Read mapping (bowtie, samtools)](4.-Read-Mapping) | Frank Oliver Glöckner, Kim
 27.03 |	[rDNA from metagenomes (SortMeRNA)](5.-rDNA-from-metagenomes) | Ivaylo Kostadinov, Kim

@@ -19,11 +19,11 @@ Your starting materials are the sequencing data for shotgun metagenome and the 1
 1. Write a short (max. 1 page!) summary of your work in the style of a journal publication, i.e. the following three sections should be present: Background, Materials & Methods, Results & Discussion.
    * The Background should cover the "Why am I interested in that sample?" 
    * The Materials & Methods should make sure anyone can reproduce your experiment.
-   * The Discussion should be focused on the differences you see in the taxonomic makeup of **the same sample**, by using **different approaches**. You should also attempt at least a basic ecological interpretation.
-1. Be prepared to show and discuss your work in less than 10 min. on 24. April 2017. We will also discuss what problem you ran into, how you could continue these analyses, etc.
+   * The Results & Discussion should be focused on the resulting differences you see in the taxonomic makeup of **the same sample**, by using **different approaches**. You should also attempt at least a basic ecological interpretation/discussion.
+1. Be prepared to show and discuss your work in less than 10 min. on 24. April 2017. We will also discuss issues you ran into, how you could continue your analyses, etc.
 ***
 ### Extra Credit Work
 You can attempt to solve any of the following in addition to the mandatory work described above. Your efforts on these (even if incomplete or unsuccessful) will count towards the evaluation of the whole task, but only positively (you get extra credit for trying).
 1. Determine the most abundant group of organisms in the sample (choose either dataset or a consensus if you can make one), download the genome of an organism from that group and map the metagenomic reads to it.
 1. Find a function (gene) which is relatively ubiquitous in the marine environment and has a Pfam model available, and scan the metagenome data for it.
-1. Implement any of the steps from the mandatory part using Docker.
+1. Implement any of the steps from the mandatory part by writing an own Dockerfile, create an own image, and run it using Docker.

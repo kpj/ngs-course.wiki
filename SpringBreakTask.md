@@ -1,0 +1,29 @@
+# Homework Task for Spring Break 2017
+## General Information
+* Due Date: 24. April 2017
+* Deliverables:
+  * Written report (max. 1 page, see details below)
+  * Oral presentation of work (5-10 min.; slides are allowed, but not required)
+* Work in groups of two is allowed. The groups should be reported by email to Prof. Glöckner no later than 04. April 2017.
+* The work on this task counts towards your course grade.
+
+## Task Description
+Your starting materials are the sequencing data for shotgun metagenome and the 16S rDNA amplicon library for a sample from the [Ocean Sampling Day](http://oceansamplingday.org).
+
+* TODO(@Ivo): add links to sample files on owncloud
+
+1. Compare the microbial taxonomic makeup of the sample based on the metagenome and the amplicon data
+   1. Pre-process the metagenomic data with the tools you already know (quality control, primer clipping, read merging)
+   1. Extract the rDNA reads from the pre-processed metagenome data
+   1. Run taxonomic analysis of the rDNA reads you extracted from the metagenome and the 16S amplicon library and compare the results.
+1. Write a short (max. 1 page!) summary of your work in the style of a journal publication, i.e. the following three sections should be present: Background, Materials & Methods, Results & Discussion.
+   * The Background should cover the "Why am I interested in that sample?" 
+   * The Materials & Methods should make sure anyone can reproduce your experiment.
+   * The Discussion should be focused on the differences you see in the taxonomic makeup of **the same sample**, by using **different approaches**. You should also attempt at least a basic ecological interpretation.
+1. Be prepared to show and discuss your work in less than 10 min. on 24. April 2017. We will also discuss what problem you ran into, how you could continue these analyses, etc.
+***
+### Extra Credit Work
+You can attempt to solve any of the following in addition to the mandatory work described above. Your efforts on these (even if incomplete or unsuccessful) will count towards the evaluation of the whole task, but only positively (you get extra credit for trying).
+1. Determine the most abundant group of organisms in the sample (choose either dataset or a consensus if you can make one), download the genome of an organism from that group and map the metagenomic reads to it.
+1. Find a function (gene) which is relatively ubiquitous in the marine environment and has a Pfam model available, and scan the metagenome data for it.
+1. Implement any of the steps from the mandatory part using Docker.

@@ -15,7 +15,7 @@ Your starting materials are the sequencing data for shotgun metagenome and the 1
 1. Compare the microbial taxonomic makeup of the sample based on the metagenome and the amplicon data
    1. Pre-process the metagenomic data with the tools you already know (quality control, primer clipping, read merging)
    1. Extract the rDNA reads from the pre-processed metagenome data
-   1. Run taxonomic analysis of the rDNA reads you extracted from the metagenome and the 16S amplicon library and compare the results.
+   1. Run taxonomic analysis of the rDNA reads you extracted from the metagenome and the 16S amplicon library and compare the results. **TIP:** Upload the 16S rDNA reads, you extracted from the metagenomic data, and the 16S amplicon data in the same SILVAngs project - make sure to name your files in a way that you can distinguish which one is which (SILVAngs uses the file name as the sample name).
 1. Write a short (max. 1 page!) summary of your work in the style of a journal publication, i.e. the following three sections should be present: Background, Materials & Methods, Results & Discussion.
    * The Background should cover the "Why am I interested in that sample?" 
    * The Materials & Methods should make sure anyone can reproduce your experiment.

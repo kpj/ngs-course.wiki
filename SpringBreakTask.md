@@ -27,6 +27,7 @@ You can attempt to solve any of the following in addition to the mandatory work 
 1. Determine the most abundant group of organisms in the sample (choose either dataset or a consensus if you can make one), download the genome of an organism from that most abundant group and map the metagenomic reads to it.
 1. Find a function (gene) which is relatively ubiquitous in the marine environment and has a PFAM model available, and scan the metagenome data for it.
 1. Implement any of the steps from the mandatory part by writing an own Dockerfile, create an own image, and run it using Docker.
+***
 
 ### Tools repository ###
 In case you were not able to install and run the tools by your own. All tools can also be found on the server at:

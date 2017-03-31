@@ -28,7 +28,6 @@ You can attempt to solve any of the following in addition to the mandatory work 
 1. Find a function (gene) which is relatively ubiquitous in the marine environment and has a PFAM model available, and scan the metagenome data for it.
 1. Implement any of the steps from the mandatory part by writing an own Dockerfile, create an own image, and run it using Docker.
 ***
-
 ### Tools repository ###
 In case you were not able to install and run the tools by your own. All tools can also be found on the server at:
 /opt/ngs-course/tools 

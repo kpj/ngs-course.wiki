@@ -1,8 +1,8 @@
 # Homework Task for Spring Break 2017
 ## General Information
-* Due Date: 24. April 2017
+* Due Date: 21/24. April 2017
 * Deliverables:
-  * Written report (max. 2 pages, see details below)
+  * Written report (max. 2 pages, see details below), please send it not later than 21.04.2017. 
   * Oral presentation of work (5-10 min.; slides are allowed, but not required)
 * Work in groups of two is allowed. The groups should be reported by email to Prof. Glöckner no later than 04. April 2017.
 * The work on this task counts towards your course grade.
@@ -20,6 +20,7 @@ Your starting materials are the sequencing data for shotgun metagenome and the 1
    * The Background should cover the "Why am I interested in that sample?" 
    * The Materials & Methods should make sure anyone can reproduce your experiment.
    * The Results & Discussion should be focused on the resulting differences you see in the taxonomic makeup of the metagenome and amplicon data which were derived from **the same sample**, by using **different (metagenomic and amplicon based) approaches**. You should also attempt at least a basic ecological interpretation/discussion.
+The report needs to be send not later than 21.04.2017 to all of us.
 1. Be prepared to show and discuss your work in less than 10 min. on 24. April 2017. We will also discuss issues you ran into, how you could continue your analyses, etc.
 ***
 ### Extra Credit Work

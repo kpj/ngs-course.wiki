@@ -8,9 +8,9 @@
 * The work on this task counts towards your course grade.
 
 ## Task Description
-Your starting materials are the sequencing data for shotgun metagenome and the 16S rDNA amplicon library for a sample from the [Ocean Sampling Day](http://oceansamplingday.org).
-
-* TODO(@Ivo): add links to sample files on owncloud
+Your starting materials are the sequencing data for shotgun metagenome and the 16S rDNA amplicon library for a sample from the [Ocean Sampling Day](http://oceansamplingday.org). You can find the data:
+* On the server under: `/opt/ngs-course/spring_break_task_data/`
+* For download here: https://owncloud.mpi-bremen.de/index.php/s/GJNZON6o3mrtodW
 
 1. Compare the microbial taxonomic makeup of the sample based on the metagenome and the 16S rDNA amplicon data
    1. Pre-process the metagenomic data with the tools you already know (quality control, adaptor clipping, read merging)

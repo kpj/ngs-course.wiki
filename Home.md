@@ -1,6 +1,6 @@
 # CompLife summer semester 2017
 course number: 550441 (Bioinformatics for Next Generation Sequencing)
-#Overview
+# Overview
 Date | Topic | Responsible
 :---|:---|:---
 06.02 | Experimental design, sequencing technologies, statistics | Frank Oliver Glöckner
